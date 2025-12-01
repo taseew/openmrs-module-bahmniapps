@@ -5,7 +5,7 @@ angular.module('bahmni.common.displaycontrol.pacsOrders')
         function (orderService, orderTypeService, spinner, messagingService, $window, $translate, pacsService) {
             var controller = function ($scope) {
                 $scope.orderTypeUuid = orderTypeService.getOrderTypeUuid($scope.orderType);
-                const radiologyImageUrl = $scope.section.pacsStudyUrl || "/ohif/viewer?StudyInstanceUIDs={{studyUID}}";
+                const radiologyImageUrl = $scope.section.pacsStudyUrl || "http://localhost:3000/viewer?StudyInstanceUIDs={{studyUID}}";
                 var includeAllObs = true;
                 var getOrders = function () {
                     var params = {
